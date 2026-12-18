@@ -1,0 +1,49 @@
+{
+  "name": "@yunmiao/studymate",
+  "version": "2.2.0",
+  "description": "StudyMate：学习系统的十二个技能（AGH 社区插件）",
+  "type": "module",
+  "license": "MIT",
+  "exports": "./index.mjs",
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "files": [
+    "index.mjs",
+    "skills/**",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "agh-plugin",
+    "learning",
+    "skills"
+  ],
+  "agnes": {
+    "plugins": [
+      {
+        "id": "ext:yunmiao/studymate",
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "StudyMate 学习系统",
+          "summary": "把 StudyMate 的十二个学习技能带进 AGH。",
+          "description": "StudyMate：自学/答疑技能包（总控、课程设计、讲解、出题评估、资料收集、采图、记录维护、答疑）。",
+          "locales": {
+            "zh-CN": {
+              "displayName": "StudyMate 学习系统",
+              "summary": "把 StudyMate 的十二个学习技能带进 AGH。",
+              "description": "StudyMate：自学/答疑技能包（总控、课程设计、讲解、出题评估、资料收集、采图、记录维护、答疑）。"
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "skills"
+    ]
+  }
+}
